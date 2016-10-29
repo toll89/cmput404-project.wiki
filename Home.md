@@ -3,6 +3,9 @@
 
 ## 2) [Sample Models from Hindle](https://github.com/abramhindle/CMPUT404-project-socialdistribution/blob/master/example-article.json)
 
+## 3) [Requirements](https://github.com/zhirunn/cmput404-project/wiki/References)  
+
+
 ## Admin Page Login  
 * username: root  
 * password: cmput404  
