@@ -6,3 +6,7 @@
 ## Admin Page Login  
 * username: root  
 * password: cmput404  
+
+## Sample User Login 
+* username: jtoll  
+* password: cmput404  
