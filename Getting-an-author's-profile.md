@@ -12,12 +12,13 @@ If an invalid author ID is given, a 404 will be returned.
    "bio":"john's bio", //Bio of the author
    "first_name":"John", //First name of the author
    "last_name":"Doe", //Last name of the author
-   "displayName":"John Doe", \t//Display name of the author
-   "url":"http://127.0.0.1:8000/author/84ca9294-7021-44d5-a90d-f208837fe329",
-   "email":"johndoe@doe.com",
-   "host":"http://127.0.0.1:8000/",
-   "github_username":"john's github url",
-   "friends":[ 
+   "displayName":"John Doe", //Display name of the author
+   "url":"http://127.0.0.1:8000/author/84ca9294-7021-44d5-a90d-f208837fe329", //URL to the author's profile page
+   "email":"johndoe@doe.com", //Author's email (Optional field)
+   "host":"http://127.0.0.1:8000/", //Host this author is located on
+   "github_username":"john's github url", //Author's github username (optional field)
+   "friends":[ //A list of all the friends this user has. Each entry will be an author itself.
+{
 
    ],
    "id":"84ca9294-7021-44d5-a90d-f208837fe329"
