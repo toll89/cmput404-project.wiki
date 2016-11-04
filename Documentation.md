@@ -21,3 +21,10 @@ All currently implemented API endpoints are documented here, with complete descr
 > * Request: **POST OR PUT**
 > * Location: **/service/author/{author_id}**
 > * Authentication Required: **Yes**
+
+***
+
+> ### [Creating a new comment](https://github.com/zhirunn/cmput404-project/wiki/Creating-a-new-comment)
+> * Request: **POST OR PUT**
+> * Location: **/service/posts/{post_id}/comments**
+> * Authentication Required: **Yes**
