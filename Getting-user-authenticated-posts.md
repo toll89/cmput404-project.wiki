@@ -11,9 +11,9 @@ Returns all posts that a currently authenticated user can see. For each post it 
 
 ```javascript
 { 
-   "count":2,
-   "query":"posts",
-   "posts":[ 
+   "count":2, //The number of posts returned
+   "query":"posts", //The query originally requested
+   "posts":[ //A list of all the posts
       { 
          "origin":"http://www.someorigin.com",
          "count":2,
