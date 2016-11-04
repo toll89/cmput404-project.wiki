@@ -7,6 +7,4 @@ Returns all posts that a currently authenticated user can see. Authentication is
 * Optional GET parameter: 'page'={integer}
   * The current page you want to see if there are more posts than size. If no page or an invalid page is given, it will default to page 0.
 
-***
-* Returns all posts that a currently authenticated user can see.
-* Authenticate via HTTP Basic Auth with an author's username and password.
+## Example Response
