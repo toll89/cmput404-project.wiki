@@ -17,7 +17,7 @@ All currently implemented API endpoints are documented here, with complete descr
 
 ***
 
-> ### [Creating a new post](https://github.com/zhirunn/cmput404-project/wiki/Getting-an-author's-profile)
-> * Request: **POST**
+> ### [Creating a new post](https://github.com/zhirunn/cmput404-project/wiki/Creating-a-new-post)
+> * Request: **POST OR PUT**
 > * Location: **/service/author/{author_id}**
 > * Authentication Required: **No**
