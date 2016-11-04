@@ -5,6 +5,8 @@ Creates a new comment for the specific post. Authentication is required and is a
 
 ## Example Request Body
 
+{"comment":"test comment","contentType":"text/plain"}
+
 ```javascript
 { 
    "title":"Test Post", //Title of the post
