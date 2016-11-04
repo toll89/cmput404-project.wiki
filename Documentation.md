@@ -7,3 +7,6 @@ All currently implemented API endpoints are documented here, with complete descr
 > * Request: **GET**
 > * Location: **/service/author/posts**
 ***
+> ### [Getting an author's profile](https://github.com/zhirunn/cmput404-project/wiki/Getting-an-author's-profile)
+> * Request: **GET**
+> * Location: **/service/author/posts**
