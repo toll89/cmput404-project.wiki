@@ -15,23 +15,23 @@ Returns all posts that a currently authenticated user can see. For each post it 
    "query":"posts", //The query originally requested
    "posts":[ //A list of all the posts
       { 
-         "origin":"http://www.someorigin.com",
-         "count":2,
-         "contentType":"text/plain",
-         "description":"Some description",
-         "title":"Post 2",
-         "author":{ 
-            "url":"http://test.com",
-            "host":"http://test.com",
-            "github":"sdfsdfsf",
-            "displayname":"root",
-            "id":"bfc592d7-9475-4923-9b08-cec9db7d6fa7"
+         "origin":"http://www.someorigin.com", //Post origin
+         "count":2, //Number of comments in each post
+         "contentType":"text/plain", //Post Content type - either "text/plain" or "text/xmarkup"
+         "description":"Some description", //Post description
+         "title":"Post 2", //Post title
+         "author":{ //Author of the post
+            "url":"http://127.0.0.1/author/bfc592d7-9475-4923-9b08-cec9db7d6fa7", //URL to the author's profile page
+            "host":"http://127.0.0.1/", //Host site of the author
+            "github":"http://www.github.com/someuser", //Link to author's github
+            "displayname":"root", //What the user's display name is
+            "id":"bfc592d7-9475-4923-9b08-cec9db7d6fa7" //Author's ID (UUID)
          },
-         "visibility":"PRIVATE",
-         "next":"http://127.0.0.1:8000/service/posts/574703f4-b9a7-4a19-9cca-9e76c858ad6f/comments",
-         "content":"Some more content",
-         "source":"http://www.somesource.com",
-         "comments":[ 
+         "visibility":"PRIVATE", //Visibility of this post (PRIVATE, SERVERONLY, PUBLIC, FOAF, FRIENDS)
+         "next":"http://127.0.0.1:8000/service/posts/574703f4-b9a7-4a19-9cca-9e76c858ad6f/comments", //API link to get the next page of comments
+         "content":"Some more content", //Content of the post
+         "source":"http://www.somesource.com", //Source of the post
+         "comments":[ //List of all the comments (max 5 with this API)
             { 
                "comment":"John's other test comment",
                "published":"2016-11-04T00:07:56+00:00",
