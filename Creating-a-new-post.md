@@ -5,7 +5,17 @@ Creates a new post. Authentication is required and is available via HTTP Basic A
 
 ## Example Request Body
 
-{"csrfmiddlewaretoken":"LLHzlSk0vIgF9mQIYhsfWJapslpSxTZj6nWZ9htptjVA1jqEs4p13xEhQS813RMr","title":"Test Post","description":"Test Description","content":"Test Content","categories":"Test Categories","visibility":"PUBLIC","contentType":"text/plain"}:
+```javascript
+{ 
+   "csrfmiddlewaretoken":"LLHzlSk0vIgF9mQIYhsfWJapslpSxTZj6nWZ9htptjVA1jqEs4p13xEhQS813RMr",
+   "title":"Test Post",
+   "description":"Test Description",
+   "content":"Test Content",
+   "categories":"Test Categories",
+   "visibility":"PUBLIC",
+   "contentType":"text/plain"
+}
+```
 
 ## Example Response
 
