@@ -11,8 +11,8 @@ Creates a new post. Authentication is required and is available via HTTP Basic A
    "description":"Test Description", //Description of the post
    "content":"Test Content", //Post content
    "categories":"Test Categories", //Post categories
-   "visibility":"PUBLIC", //Post visibility
-   "contentType":"text/plain"
+   "visibility":"PUBLIC", //Visibility of this post (PRIVATE, SERVERONLY, PUBLIC, FOAF, FRIENDS)
+   "contentType":"text/plain" //Text type ("text/plain" or "text/xmarkdown")
 }
 ```
 
