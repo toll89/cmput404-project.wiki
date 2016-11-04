@@ -23,6 +23,7 @@ Creates a new post. Authentication is required and is available via HTTP Basic A
    "origin":"http://127.0.0.1:8000/posts/originfixthislater", //Origin of this post
    "contentType":"text/plain", //Content type of this post
    "description":"Post description", //Post description
+   "id": "7adef199-c921-4a5e-91f6-8367c8836332" //ID of the new post
    "title":"Post title", //Post title
    "visibility":"PUBLIC", //Post visibility
    "content":"Post content", //Post content
