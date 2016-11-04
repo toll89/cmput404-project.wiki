@@ -1,7 +1,7 @@
 ### Location: **/service/author/posts**
 ### Request Type: **GET**
 * Optional GET parameter: 'size'={integer}
-* * How many posts you want to see per page. If no size or an invalid size is given, it will default to 25.
+  * How many posts you want to see per page. If no size or an invalid size is given, it will default to 25.
 * Optional GET parameter: 'page'={integer}
 ..* The current page you want to see if there are more posts than size.
 
