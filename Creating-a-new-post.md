@@ -1,1 +1,1 @@
-dfg
+{"csrfmiddlewaretoken":"hWaOII1PHhW6M38JuxIAgwchRrAy0h4d7qL6mAPTYgzf9hFrjV8xoHqAN5jo9ol9","title":"Post title","description":"Post description","content":"Post content","categories":"General,Food","visibility":"PUBLIC","contentType":"text/plain"}
