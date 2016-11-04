@@ -1,7 +1,7 @@
 ## Location: **/service/posts**
 ## Request Type: **POST** or **PUT**
 
-Creates a new post. Authentication is required and is available via HTTP Basic Auth with a username and password.
+Creates a new post. Authentication is required and is available via HTTP Basic Auth with a username and password. The response will echo back the post that has been created.
 
 ## Example Request Body
 
