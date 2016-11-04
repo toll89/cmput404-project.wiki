@@ -20,6 +20,8 @@ Creates a new comment for the specific post. Authentication is required and is a
 
 ## Example Response
 
+{"comment": "test comment", "contentType": "text/plain", "author": "6a431053-35bc-4c44-8250-06c65f577864", "published": "2016-11-04T23:15:20+00:00", "post": "cafcf157-eefa-4f9a-8617-1af1dfe7b5dd", "id": "cdd048ce-f883-4481-8426-fff4656c3554"}
+
 ```javascript
 { 
    "origin":"http://127.0.0.1:8000/posts/originfixthislater", //Origin of this post
