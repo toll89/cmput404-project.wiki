@@ -5,6 +5,8 @@
 
 ## 3) [References](https://github.com/zhirunn/cmput404-project/wiki/References)  
 
+## 4) [API Documentation](https://github.com/zhirunn/cmput404-project/wiki/Documentation)  
+
 
 ## Admin Page Login  
 * username: root  
