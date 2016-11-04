@@ -33,38 +33,38 @@ Returns all posts that a currently authenticated user can see. For each post it 
          "source":"http://www.somesource.com", //Source of the post
          "comments":[ //List of all the comments (max 5 with this API)
             { 
-               "comment":"John's other test comment",
-               "published":"2016-11-04T00:07:56+00:00",
-               "contentType":"text/plain",
-               "id":"ef0a2e9b-60d2-49d9-b940-dd032f6df94c",
-               "author":{ 
-                  "url":null,
-                  "host":null,
-                  "github":"john's github url",
-                  "displayName":"John Doe",
-                  "id":"84ca9294-7021-44d5-a90d-f208837fe329"
+               "comment":"John's other test comment", //Content of the comment
+               "published":"2016-11-04T00:07:56+00:00", //Published date of the comment (ISO 8601)
+               "contentType":"text/plain", //Content type, see above
+               "id":"ef0a2e9b-60d2-49d9-b940-dd032f6df94c", //ID of this comment
+               "author":{  //Author of this comment
+                  "url": "http://127.0.0.1/author/84ca9294-7021-44d5-a90d-f208837fe329", //Url to get this author
+                  "host": "http://127.0.0.1:8000/", //Host of this author
+                  "github":"john's github url", //Github of this author
+                  "displayName":"John Doe", //Display name of this author
+                  "id":"84ca9294-7021-44d5-a90d-f208837fe329" //ID of this author
                }
             },
             { 
-               "comment":"root's test comment",
-               "published":"2016-11-04T00:07:40+00:00",
-               "contentType":"text/plain",
-               "id":"d3827907-30be-48f6-8003-86ea46d7c950",
-               "author":{ 
-                  "url":"http://test.com",
-                  "host":"http://test.com",
-                  "github":"sdfsdfsf",
-                  "displayName":"root",
-                  "id":"bfc592d7-9475-4923-9b08-cec9db7d6fa7"
+               "comment":"root's test comment", //Author of this comment
+               "published":"2016-11-04T00:07:40+00:00", //Published date of the comment (ISO 8601)
+               "contentType":"text/plain", //Content type, see above
+               "id":"d3827907-30be-48f6-8003-86ea46d7c950", //ID of this author
+               "author":{ //Author of this comment
+                  "url":"http://127.0.0.1/author/bfc592d7-9475-4923-9b08-cec9db7d6fa7", //Url of the author
+                  "host":"http://127.0.0.1:8000/", //URL of the host the author is on
+                  "github":"sdfsdfsf", //Github URL of the author
+                  "displayName":"root", //Display name of the author
+                  "id":"bfc592d7-9475-4923-9b08-cec9db7d6fa7" //ID of the author
                }
             }
          ],
-         "published":"2016-11-04T00:04:54+00:00",
-         "id":"574703f4-b9a7-4a19-9cca-9e76c858ad6f",
-         "categories":[ 
+         "published":"2016-11-04T00:04:54+00:00", //Published date of the post (ISO 8601)
+         "id":"574703f4-b9a7-4a19-9cca-9e76c858ad6f", //ID of this post
+         "categories":[ //Current categories this post is filed under
             "category1"
          ],
-         "size":25
+         "size":25 //The amount of posts requested per page. See GET parameter. Default is 25.
       },
       { 
          "origin":"http://www.someurl.com",
