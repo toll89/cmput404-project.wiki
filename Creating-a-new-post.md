@@ -18,4 +18,16 @@ Creates a new post. Authentication is required and is available via HTTP Basic A
 
 ## Example Response
 
-{"origin": "http://127.0.0.1:8000/posts/originfixthislater", "contentType": "text/plain", "description": "Post description", "title": "Post title", "visibility": "PUBLIC", "content": "Post content", "source": "http://127.0.0.1:8000/posts/fixthislater", "csrfmiddlewaretoken": "hWaOII1PHhW6M38JuxIAgwchRrAy0h4d7qL6mAPTYgzf9hFrjV8xoHqAN5jo9ol9", "author_id": "6a431053-35bc-4c44-8250-06c65f577864", "categories": "General,Food"}
+```javascript
+{ 
+   "origin":"http://127.0.0.1:8000/posts/originfixthislater", //Origin of this post
+   "contentType":"text/plain", //Content type of this post
+   "description":"Post description", //Post description
+   "title":"Post title", //Post title
+   "visibility":"PUBLIC", //Post visibility
+   "content":"Post content", //Post content
+   "source":"http://127.0.0.1:8000/posts/fixthislater", //Post source
+   "author_id":"6a431053-35bc-4c44-8250-06c65f577864", //Author ID of the poster
+   "categories":"General,Food" //Categories of this post
+}
+```
