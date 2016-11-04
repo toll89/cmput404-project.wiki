@@ -6,9 +6,18 @@ All currently implemented API endpoints are documented here, with complete descr
 > ### [Getting posts that an authenticated user can see](https://github.com/zhirunn/cmput404-project/wiki/Getting-user-authenticated-posts)
 > * Request: **GET**
 > * Location: **/service/author/posts**
+> * Authentication Required: **Yes**
 
 ***
 
 > ### [Getting an author's profile](https://github.com/zhirunn/cmput404-project/wiki/Getting-an-author's-profile)
 > * Request: **GET**
 > * Location: **/service/author/{author_id}**
+> * Authentication Required: **No**
+
+***
+
+> ### [Creating a new post](https://github.com/zhirunn/cmput404-project/wiki/Getting-an-author's-profile)
+> * Request: **POST**
+> * Location: **/service/author/{author_id}**
+> * Authentication Required: **No**
