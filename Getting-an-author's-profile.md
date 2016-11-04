@@ -13,7 +13,7 @@ If an invalid author ID is given, a 404 will be returned.
    "first_name":"John", //First name of the author
    "last_name":"Doe", //Last name of the author
    "displayName":"John Doe", //Display name of the author
-   "url":"http://127.0.0.1:8000/author/84ca9294-7021-44d5-a90d-f208837fe329", ////URL to the author's profile page
+   "url":"http://127.0.0.1:8000/author/84ca9294-7021-44d5-a90d-f208837fe329", //URL to the author's profile page
    "email":"johndoe@doe.com", //Author's email (Optional field)
    "host":"http://127.0.0.1:8000/", //Host this author is located on
    "id":"84ca9294-7021-44d5-a90d-f208837fe329" //ID of this author
