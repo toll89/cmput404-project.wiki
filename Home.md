@@ -15,3 +15,6 @@
 ## Sample User Login 
 * username: jtoll  
 * password: cmput404  
+
+## Home Page URL
+* https://cmput404t02.herokuapp.com/
