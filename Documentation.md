@@ -3,6 +3,12 @@
 All currently implemented API endpoints are documented here, with complete descriptions on how to use it and what to expect back.
 
 ***
+Getting all public posts from our server
+> * Request: **GET**
+> * Location: **/service/posts**
+> * Authentication Required: **No**
+
+***
 > ### [Getting posts that an authenticated user can see](https://github.com/zhirunn/cmput404-project/wiki/Getting-user-authenticated-posts)
 > * Request: **GET**
 > * Location: **/service/author/posts**
