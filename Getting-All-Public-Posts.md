@@ -1,4 +1,4 @@
-## Location: **/service/author/posts**
+## Location: **/service/posts**
 ## Request Type: **GET**
 
 Returns all public posts available on our server. For each post it will return up to 5 comments. No authentication necessary.
