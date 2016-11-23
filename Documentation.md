@@ -3,7 +3,7 @@
 All currently implemented API endpoints are documented here, with complete descriptions on how to use it and what to expect back.
 
 ***
-### [Getting all public posts from our server](https://github.com/toll89/cmput404-project/wiki/Getting-all-posts)
+### [Getting all public posts from our server](https://github.com/toll89/cmput404-project/wiki/Getting-All-Public-Posts)
 > * Request: **GET**
 > * Location: **/service/posts**
 > * Authentication Required: **No**
