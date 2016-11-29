@@ -7,6 +7,8 @@
 
 ## 4) [API Documentation](https://github.com/zhirunn/cmput404-project/wiki/Documentation)  
 
+## 5) [Short Demo Video](https://www.youtube.com/watch?v=nL3FX7X4NQU&t)
+
 
 ## Admin Page Login  
 * username: root  
