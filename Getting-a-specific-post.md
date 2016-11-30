@@ -8,103 +8,47 @@ If the post is not public a 404 will be returned.
 ## Example Response
 
 ```javascript
-{ 
-   "count":2, //The number of posts returned
-   "query":"posts", //The query originally requested
-   "posts":[ //A list of all the posts
-      { 
-         "origin":"http://www.someorigin.com", //Post origin
-         "count":2, //Number of comments in each post
-         "contentType":"text/plain", //Post Content type - either "text/plain" or "text/xmarkup"
-         "description":"Some description", //Post description
-         "title":"Post 2", //Post title
-         "author":{ //Author of the post
-            "url":"http://127.0.0.1/author/bfc592d7-9475-4923-9b08-cec9db7d6fa7", //URL to the author's profile page
-            "host":"http://127.0.0.1/", //Host site of the author
-            "github":"http://www.github.com/someuser", //Link to author's github
-            "displayname":"root", //What the user's display name is
-            "id":"bfc592d7-9475-4923-9b08-cec9db7d6fa7" //Author's ID (UUID)
+{  
+   "id":"32c09f07-d500-4b9c-864e-6b0be5a8ca7e", //ID of the post required
+   "title":"Group 2 Sample Public Post", //Post title
+   "source":"http://cmput404t02.herokuapp.com/service/posts/32c09f07-d500-4b9c-864e-6b0be5a8ca7e", //Post source
+   "origin":"http://cmput404t02.herokuapp.com/service/posts/32c09f07-d500-4b9c-864e-6b0be5a8ca7e", //Post origin
+   "description":"Test Post (Public)", //Post description
+   "contentType":"text/plain", //Text style (text/plain or text/x-markup)
+   "content":"This is a public post from group 2's server", //Post content
+   "author":{  //Author of the post
+      "id":"a854507b-e7cf-4b17-9c94-b9ecfd9a67e3", //Author id
+      "host":"https://cmput404t02.herokuapp.com/service/", //Host of the author
+      "displayName":"group2", //Author's display name
+      "url":"http://cmput404t02.herokuapp.com/service/author/a854507b-e7cf-4b17-9c94-b9ecfd9a67e3", //Link to get author's profile
+      "github":null, //Author's github (optional field)
+      "email":"", //Author's email (optional field)
+      "firstName":"", //Author's first name (optional field)
+      "lastName":"", //Author's last name (optional field)
+      "bio":"" //Author's bio (optional field)
+   },
+   "categories":"post,testing", //Categories of the post
+   "published":"2016-11-29T19:32:08.573095Z", //Published date of the post (ISO)
+   "visibility":"PUBLIC", //Visibility settings
+   "comments":[  //List of the post's comments
+      {  
+         "id":"2035e43f-d1d4-4fe8-a622-6a8770b6688c", //Comment id
+         "post":"32c09f07-d500-4b9c-864e-6b0be5a8ca7e", //ID to the post this comment belongs to
+         "author":{ //Comment author
+            "id":"0e9c8666-1e06-4aaf-96ea-71005e2e39c0", //Author id
+            "host":"https://cmput404t02.herokuapp.com/service/", //Host of the author
+            "displayName":"root", //Author's display name
+            "url":"http://cmput404t02.herokuapp.com/service/author/0e9c8666-1e06-4aaf-96ea-71005e2e39c0", //Link to get author's profile
+            "github":"link", //Author's github (optional field)
+            "email":"email@email.com", //Author's email (optional field)
+            "firstName":"name", //Author's first name (optional field)
+            "lastName":"testName", //Author's last name (optional field)
+            "bio":"bio" //Author's bio (optional field)
          },
-         "visibility":"PRIVATE", //Visibility of this post (PRIVATE, SERVERONLY, PUBLIC, FOAF, FRIENDS)
-         "next":"http://127.0.0.1:8000/service/posts/574703f4-b9a7-4a19-9cca-9e76c858ad6f/comments", //API link to get the next page of comments
-         "content":"Some more content", //Content of the post
-         "source":"http://www.somesource.com", //Source of the post
-         "comments":[ //List of all the comments (max 5 with this API)
-            { 
-               "comment":"John's other test comment", //Content of the comment
-               "published":"2016-11-04T00:07:56+00:00", //Published date of the comment (ISO 8601)
-               "contentType":"text/plain", //Content type, see above
-               "id":"ef0a2e9b-60d2-49d9-b940-dd032f6df94c", //ID of this comment
-               "author":{  //Author of this comment
-                  "url": "http://127.0.0.1/author/84ca9294-7021-44d5-a90d-f208837fe329", //Url to get this author
-                  "host": "http://127.0.0.1:8000/", //Host of this author
-                  "github":"john's github url", //Github of this author
-                  "displayName":"John Doe", //Display name of this author
-                  "id":"84ca9294-7021-44d5-a90d-f208837fe329" //ID of this author
-               }
-            },
-            { 
-               "comment":"root's test comment", //Content of the comment
-               "published":"2016-11-04T00:07:40+00:00", //Published date of the comment (ISO 8601)
-               "contentType":"text/plain", //Content type, see above
-               "id":"d3827907-30be-48f6-8003-86ea46d7c950", //ID of this comment
-               "author":{ //Author of this comment
-                  "url":"http://127.0.0.1/author/bfc592d7-9475-4923-9b08-cec9db7d6fa7", //Url of the author
-                  "host":"http://127.0.0.1:8000/", //URL of the host the author is on
-                  "github":"sdfsdfsf", //Github URL of the author
-                  "displayName":"root", //Display name of the author
-                  "id":"bfc592d7-9475-4923-9b08-cec9db7d6fa7" //ID of the author
-               }
-            }
-         ],
-         "published":"2016-11-04T00:04:54+00:00", //Published date of the post (ISO 8601)
-         "id":"574703f4-b9a7-4a19-9cca-9e76c858ad6f", //ID of this post
-         "categories":[ //Current categories this post is filed under
-            "category1"
-         ],
-         "size":25 //The amount of posts requested per page. See GET parameter. Default is 25.
-      },
-      { 
-         "origin":"http://www.someurl.com", //Post origin
-         "count":1, //Number of comments this post has
-         "contentType":"text/plain", //Post Content type - either "text/plain" or "text/xmarkup"
-         "description":"This is a test post", //Post description
-         "title":"Post 1", //Title of the post
-         "author":{ //Post author
-            "url":"http://127.0.0.1/author/bfc592d7-9475-4923-9b08-cec9db7d6fa7", //Link to the author's page
-            "host":"http://127.0.0.1/", //The host this author is located on
-            "github":"sdfsdfsf", //Author's github URL
-            "displayname":"root", //Display name of this author
-            "id":"bfc592d7-9475-4923-9b08-cec9db7d6fa7" //Author's unique ID
-         },
-         "visibility":"PUBLIC", //Visibility of this post (PRIVATE, SERVERONLY, PUBLIC, FOAF, FRIENDS)
-         "next":"http://127.0.0.1:8000/service/posts/b0f623f5-7096-4553-a7ed-bcb8692244cd/comments", //API link to get the next page of comments
-         "content":"Post content", //Content of the post
-         "source":"http://www.someurl.com", //Source of the post
-         "comments":[ //List of all the comments (max 5 with this API)
-            { 
-               "comment":"John's test comment", //Content of the comment
-               "published":"2016-11-04T00:07:26+00:00", //Published date of the comment (ISO 8601)
-               "contentType":"text/plain", //Content type, see above
-               "id":"1e532fda-cdcd-45b6-a83f-add6331a59ca",
-               "author":{ //Author of this comment
-                  "url":"http://127.0.0.1/author/84ca9294-7021-44d5-a90d-f208837fe329", //Link to the author's profile page
-                  "host":"http://127.0.0.1/", //The host this author is located on
-                  "github":"john's github url", //Github page of the author
-                  "displayName":"John Doe", //Display name of this author
-                  "id":"84ca9294-7021-44d5-a90d-f208837fe329" //Author's unique ID
-               }
-            }
-         ],
-         "published":"2016-11-04T00:04:19+00:00", //Published date of the post (ISO 8601)
-         "id":"b0f623f5-7096-4553-a7ed-bcb8692244cd", //ID of this post
-         "categories":[ //Current categories this post is filed under
-            "general",
-            "testcategory"
-         ],
-         "size":25 //The amount of posts requested per page. See GET parameter. Default is 25.
+         "comment":"Sample comment", //Comment content
+         "contentType":"text/plain", //Text style (text/plain or text/x-markup)
+         "published":"2016-11-30T05:59:19.407901Z" //Comment publish date (ISO)
       }
-   ],
-   "size":25 //The amount of posts requested per page. See GET parameter. Default is 25.
+   ]
 }
 ```
