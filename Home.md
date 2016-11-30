@@ -9,6 +9,10 @@
 
 ## 5) [Short Demo Video](https://www.youtube.com/watch?v=nL3FX7X4NQU&t)
 
+## 6) [Presentation Video](https://www.youtube.com/watch?v=2E7qQd3b7F0&feature=youtu.be)
+
+## 7) [Heroku Link](https://cmput404t02.herokuapp.com/)
+
 
 ## Admin Page Login  
 * username: root  
