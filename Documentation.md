@@ -44,8 +44,8 @@ All currently implemented API endpoints are documented here, with complete descr
 
 ***
 
-> ### [Checking if two users are friends](https://github.com/toll89/cmput404-project/wiki/Sending-or-Accepting-a-Friend-Request)
-> * Request: **POST OR PUT**
+> ### [Checking if two users are friends](https://github.com/toll89/cmput404-project/wiki/Checking-if-two-users-are-friends)
+> * Request: **GET**
 > * Location: **/service/friends/{author_id}/{author_id}/**
 > * Authentication Required: **No**
 
