@@ -15,10 +15,18 @@ All currently implemented API endpoints are documented here, with complete descr
 > * Authentication Required: **Yes**
 
 ***
+
 > ### [Getting a specific post](https://github.com/toll89/cmput404-project/wiki/Getting-a-specific-post)
 > * Request: **GET**
 > * Location: **/service/posts/{post_id}/**
 > * Authentication Required: **No**
+
+***
+
+> ### [Deleting a specific post](https://github.com/toll89/cmput404-project/wiki/Getting-a-specific-post)
+> * Request: **DELETE**
+> * Location: **/service/posts/{post_id}/**
+> * Authentication Required: **Yes**
 
 ***
 
