@@ -37,7 +37,7 @@ All currently implemented API endpoints are documented here, with complete descr
 
 ***
 
-> ### [Sending/Accepting a Friend Request](https://github.com/toll89/cmput404-project/wiki/Sending-Accepting-a-Friend-Request)
+> ### [Sending/Accepting a Friend Request](https://github.com/toll89/cmput404-project/wiki/Sending-or-Accepting-a-Friend-Request)
 > * Request: **POST OR PUT**
 > * Location: **/service/posts/{post_id}/comments**
 > * Authentication Required: **Yes**
