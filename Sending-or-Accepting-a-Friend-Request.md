@@ -33,12 +33,10 @@ If a friend request has already been sent, a 404 will be returned.
 ## Example Response
 
 ```javascript
-{ 
-   "comment":"test comment", //The comment that was added
-   "contentType":"text/plain", //Type of content ("text/plain" or "text/xmarkup")
-   "author":"6a431053-35bc-4c44-8250-06c65f577864", //Author ID of the comment author
-   "published":"2016-11-04T23:15:20+00:00", //Published date (ISO 8601)
-   "post":"cafcf157-eefa-4f9a-8617-1af1dfe7b5dd", //The ID of the post this comment is posted under
-   "id":"cdd048ce-f883-4481-8426-fff4656c3554" //The unique ID of this comment
+{  
+   "requestee":"a854507b-e7cf-4b17-9c94-b9ecfd9a67e3", //ID of who the friend request was sent to
+   "accepted":null, //null if a request has been sent. true if the request has been accepted.
+   "id":"5ac7155c-42bc-4d35-8579-c8c394f85b0d", //id of this request
+   "requester":"0e9c8666-1e06-4aaf-96ea-71005e2e39c0" //ID of who this friend request is from
 }
 ```
