@@ -1,4 +1,4 @@
-## Location: **/service/posts/{post_id}/comments**
+## Location: **/service/friendrequest/**
 ## Request Type: **POST** or **PUT**
 
 Sends a friend request. If one already exists from the other user, it will accept it and the two users will become friends.
