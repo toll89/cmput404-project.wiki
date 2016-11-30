@@ -6,9 +6,25 @@ Creates a new comment for the specific post. Authentication is required and is a
 ## Example Request Body
 
 ```javascript
-{ 
-   "comment":"test comment", //Comment content
-   "contentType":"text/plain" //Type of content ("text/plain" or "text/xmarkup")
+{  
+   "query":"friendrequest",
+   "author":{  
+      "id":"0e9c8666-1e06-4aaf-96ea-71005e2e39c0",
+      "host":"https://cmput404t02.herokuapp.com/service/",
+      "displayName":"root",
+      "url":"http://cmput404t02.herokuapp.com/service/author/0e9c8666-1e06-4aaf-96ea-71005e2e39c0",
+      "github":null,
+      "email":"",
+      "firstName":"",
+      "lastName":"",
+      "bio":""
+   },
+   "friend":{  
+      "id":"a854507b-e7cf-4b17-9c94-b9ecfd9a67e3",
+      "displayName":"group2",
+      "host":"https://cmput404t02.herokuapp.com/service/",
+      "url":"https://cmput404t02.herokuapp.com/service/author/a854507b-e7cf-4b17-9c94-b9ecfd9a67e3"
+   }
 }
 ```
 
