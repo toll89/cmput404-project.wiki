@@ -1,11 +1,9 @@
-## Location: **/service/posts**
+## Location: **/service/posts/{post_id}/**
 ## Request Type: **GET**
 
-Returns all public posts available on our server. For each post it will return up to 5 comments. No authentication necessary.
-* Optional GET parameter: 'size'={integer}
-  * How many posts you want to see per page. If no size or an invalid size is given, it will default to 25.
-* Optional GET parameter: 'page'={integer}
-  * The current page you want to see if there are more posts than size. If no page or an invalid page is given, it will default to page 0.
+Returns the specific post requested. No authentication required.
+
+If the post is not public a 404 will be returned.
 
 ## Example Response
 
