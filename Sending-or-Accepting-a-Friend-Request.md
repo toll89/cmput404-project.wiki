@@ -3,6 +3,8 @@
 
 Sends a friend request. If one already exists from the other user, it will accept it and the two users will become friends.
 
+If a friend request has already been sent, a 404 will be returned.
+
 ## Example Request Body
 
 ```javascript
